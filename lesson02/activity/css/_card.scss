@@ -1,0 +1,62 @@
+//this file contains all the styling for Rolodex card
+.card {
+  display: flex;
+  gap: 4rem;
+  max-width: 650px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: $card-bg;
+  border: 2px solid #004066;
+  border-radius: 10px;
+
+  //class .card_left
+  &_left {
+    width: 200px;
+    text-align: center;
+
+    .card_photo {
+      width: 110px;
+      height: 110px;
+      object-fit: cover;
+      margin-bottom: 0.2rem;
+    }
+
+    .card_name {
+      font-size: $font-size-name;
+      margin-bottom: 0.2rem;
+      
+    }
+
+    .card_title {
+      font-size: $font-size-title;
+      margin-bottom: 1rem;
+    }
+  }
+
+  //class .card_right
+  &_right {
+    flex: 1;
+    background: $primary-blue;
+
+    .card_details {
+      font-size: $font-size-details;
+      list-style: none;
+      padding: 15px;
+
+      li {
+        margin: 0.4rem 0;
+      }
+    }
+  }
+}
+//Responsive layout for small screen
+@media (max-width: 480px) {
+  .card {
+    flex-direction: column;
+    text-align: center;
+
+    &_left {
+      margin: 0 auto;
+    }
+  }
+}
